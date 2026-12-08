@@ -90,33 +90,33 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cme Group Authentication](https://apis.io/security/cme-group/cme-group-authentication/)
-- [Cme Group Domain Security](https://apis.io/security/cme-group/cme-group-domain-security/)
-- [Cme Group Vulnerability Disclosure](https://apis.io/security/cme-group/cme-group-vulnerability-disclosure/)
+- [CME Group Authentication](https://apis.io/security/cme-group/cme-group-authentication/)
+- [CME Group Domain Security](https://apis.io/security/cme-group/cme-group-domain-security/)
+- [CME Group Vulnerability Disclosure](https://apis.io/security/cme-group/cme-group-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Cme Group Scopes](https://apis.io/scopes/cme-group/cme-group-scopes/)
+- [CME Group Scopes](https://apis.io/scopes/cme-group/cme-group-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cme Group Plans Pricing](https://apis.io/plans/cme-group/cme-group-plans-pricing/)
+- [CME Group Plans Pricing](https://apis.io/plans/cme-group/cme-group-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cme Group Rate Limits](https://apis.io/rate-limits/cme-group/cme-group-rate-limits/)
+- [CME Group Rate Limits](https://apis.io/rate-limits/cme-group/cme-group-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cme Group Finops](https://apis.io/finops/cme-group/cme-group-finops/)
+- [CME Group Finops](https://apis.io/finops/cme-group/cme-group-finops/)
 
 ## Where to find this API
 
@@ -136,18 +136,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 38.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 71.4 |
-| Access clarity | 42.1 |
+| Access clarity | 34.0 |
 
-**Agent readiness 18.6** — agent-aware
+**Agent readiness 18.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -172,6 +172,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 50.9** — Securities & Market Data
 
